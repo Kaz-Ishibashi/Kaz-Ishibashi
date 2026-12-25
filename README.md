@@ -2,6 +2,13 @@
 
 名古屋工業大学の大学院で、声や話し方の特徴から認知症やパーキンソン病の兆候を捉えられるかを研究しています。
 
+## 共著論文
+
+[Performance-weighted ensemble learning for detecting patients with FTD and ALS from short reading tasks](https://doi.org/10.1038/s41598-026-73857-1)  
+*Scientific Reports*（2026年）
+
+短い音読課題の音声から、前頭側頭型認知症（FTD）と筋萎縮性側索硬化症（ALS）の兆候を捉える機械学習手法（PWEL）を検討した研究です。私はデータ分析を担当しました。
+
 ## 普段使っている技術
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python"> &nbsp;
