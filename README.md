@@ -25,7 +25,7 @@
 
 以下は、主にバイブコーディングやインターンシップで少し試した程度です。
 
-- **言語・開発環境**　Java · C · JavaScript · Processing
+- **言語・開発環境**　Java · C · JavaScript · Processing · JetBrains IDEs
 - **Web 開発**　Vue · React · Flask · FastAPI
 - **数値計算・シミュレーション**　MATLAB · Simulink
 
