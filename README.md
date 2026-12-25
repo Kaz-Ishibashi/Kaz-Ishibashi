@@ -32,6 +32,8 @@
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" title="Docker"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="28" height="28" alt="GitLab" title="GitLab">
 
+MATLAB と Simulink にも少し触れたことがあります。
+
 ## 研究の合間に作ったもの
 
 ### [RecoverAUFromOpenFace](https://github.com/Kaz-Ishibashi/RecoverAUFromOpenFace)　`C++` `Python`
@@ -46,6 +48,9 @@ OpenFace で動画を解析した後に、顔の各部位の動き（Action Unit
 
 以下の3社で、エンジニア職のサマーインターンシップに参加しました。
 
-- 株式会社kubell
-- トヨタテクニカルディベロップメント株式会社（TTDC）
-- 東芝デジタルエンジニアリング株式会社（TDEN）
+- **株式会社kubell（10日間）**  
+  チャットアプリケーションへの機能追加を通じて、スクラム開発とループエンジニアリングを学びました。
+- **トヨタテクニカルディベロップメント株式会社（TTDC・5日間）**  
+  Flask を使った Web アプリケーション開発を学びました。
+- **東芝デジタルエンジニアリング株式会社（TDEN・5日間）**  
+  Python を使って GUI アプリケーションを開発しました。
