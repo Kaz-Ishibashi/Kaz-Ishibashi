@@ -9,17 +9,21 @@
 
 音声データの前処理や分析には **Python** を使っています。機械学習では **scikit-learn** を中心に、分類モデルの学習や性能評価を行っています。
 
+開発や研究では **Codex**、**Google Antigravity**、**Claude Code** を活用し、論文は **LaTeX** で書いています。
+
 ### これまでに触れた言語・技術
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="30" height="30" alt="C++" title="C++"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell" title="PowerShell"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript" title="JavaScript"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="30" height="30" alt="Vue.js" title="Vue.js"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="30" height="30" alt="Azure" title="Azure"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git">
+**言語・開発環境**　Java · C · JavaScript · Processing
 
-C++ · PowerShell · JavaScript · Vue.js · Docker · Azure · Git
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="28" height="28" alt="Java" title="Java"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="28" height="28" alt="C" title="C"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/processing/processing-original.svg" width="28" height="28" alt="Processing" title="Processing">
+
+**Web 開発**　Vue · React · Flask · FastAPI
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="28" height="28" alt="Vue" title="Vue"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="28" height="28" alt="React" title="React"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="28" height="28" alt="Flask" title="Flask"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="28" height="28" alt="FastAPI" title="FastAPI">
+
+**開発ツール**　Docker · GitLab
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" title="Docker"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="28" height="28" alt="GitLab" title="GitLab">
 
 ## 研究の合間に作ったもの
 
