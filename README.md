@@ -12,27 +12,22 @@
 ## 普段使っている技術
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python"> &nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="44" height="44" alt="Docker" title="Docker"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="44" height="44" alt="GitLab" title="GitLab"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/latex/latex-original.svg" width="44" height="44" alt="LaTeX" title="LaTeX">
 
 音声データの前処理や分析には **Python** を使っています。機械学習では **scikit-learn** を中心に、分類モデルの学習や性能評価を行っています。
 
-開発や研究では **Codex**、**Google Antigravity**、**Claude Code** を活用し、論文は **LaTeX** で書いています。
+開発環境の構築には **Docker**、コードの管理には **GitLab** を使い、論文は **LaTeX** で書いています。開発や研究では **Codex**、**Google Antigravity**、**Claude Code** も使っています。
 
-### これまでに触れた言語・技術
+## 少し触れたことのある言語・技術
 
-**言語・開発環境**　Java · C · JavaScript · Processing
+以下は、主にバイブコーディングやインターンシップで少し試した程度です。
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="28" height="28" alt="Java" title="Java"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="28" height="28" alt="C" title="C"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/processing/processing-original.svg" width="28" height="28" alt="Processing" title="Processing">
-
-**Web 開発**　Vue · React · Flask · FastAPI
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="28" height="28" alt="Vue" title="Vue"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="28" height="28" alt="React" title="React"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="28" height="28" alt="Flask" title="Flask"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="28" height="28" alt="FastAPI" title="FastAPI">
-
-**開発ツール**　Docker · GitLab
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" title="Docker"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="28" height="28" alt="GitLab" title="GitLab">
-
-MATLAB と Simulink にも少し触れたことがあります。
+- **言語・開発環境**　Java · C · JavaScript · Processing
+- **Web 開発**　Vue · React · Flask · FastAPI
+- **数値計算・シミュレーション**　MATLAB · Simulink
 
 ## 研究の合間に作ったもの
 
