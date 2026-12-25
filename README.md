@@ -2,7 +2,24 @@
 
 名古屋工業大学の大学院で、声や話し方の特徴から認知症やパーキンソン病の兆候を捉えられるかを研究しています。
 
-普段は Python で音声データを分析しています。研究を進める中で、何度も同じ作業を繰り返していることに気づくと、小さなツールを作ることがあります。
+## 普段使っている技術
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn">
+
+音声データの前処理や分析には **Python** を使っています。機械学習では **scikit-learn** を中心に、分類モデルの学習や性能評価を行っています。
+
+### これまでに触れた言語・技術
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="30" height="30" alt="C++" title="C++"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell" title="PowerShell"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript" title="JavaScript"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="30" height="30" alt="Vue.js" title="Vue.js"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="30" height="30" alt="Azure" title="Azure"> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git">
+
+C++ · PowerShell · JavaScript · Vue.js · Docker · Azure · Git
 
 ## 研究の合間に作ったもの
 
@@ -13,3 +30,11 @@ OpenFace で動画を解析した後に、顔の各部位の動き（Action Unit
 ### [translate_azure](https://github.com/Kaz-Ishibashi/translate_azure)　`Python` `PowerShell`
 
 英語の論文を読むとき、翻訳サービスに文章を少しずつ貼り付ける手間を減らしたくて作りました。コマンドを一つ実行すると、Azure AI Translator で英文ファイルを日本語に翻訳し、結果をファイルに保存してクリップボードにもコピーします。
+
+## サマーインターンシップ
+
+以下の3社で、エンジニア職のサマーインターンシップに参加しました。
+
+- 株式会社kubell
+- トヨタテクニカルディベロップメント株式会社（TTDC）
+- 東芝デジタルエンジニアリング株式会社（TDEN）
